@@ -5,6 +5,7 @@ const navItems = [
   { to: '/categories',  icon: '◈', label: 'Catégories' },
   { to: '/fournisseurs',icon: '◉', label: 'Fournisseurs' },
   { to: '/produits',    icon: '◆', label: 'Produits' },
+  { to: '/client-dashboard', icon: '🛒', label: 'Dashboard Client' },
 ];
 
 const styles = {

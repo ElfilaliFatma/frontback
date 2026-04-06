@@ -18,6 +18,7 @@ export default function Produits() {
   const [toast, setToast] = useState(null);
   const [confirm, setConfirm] = useState(null);
 
+
   const notify = (message, type = 'success') => {
     setToast({ message, type });
     setTimeout(() => setToast(null), 3500);
@@ -33,6 +34,7 @@ export default function Produits() {
       setData(prods.data);
       setCategories(cats.data);
       setFournisseurs(fours.data);
+
     } catch {
       notify('Erreur lors du chargement', 'error');
     } finally {
@@ -102,8 +104,6 @@ export default function Produits() {
     }
   };
 
-
-
   const columns = [
     { key: 'id', label: '#' },
     {
@@ -151,7 +151,7 @@ export default function Produits() {
           {v}
         </span>
       ),
-    },
+    }
   ];
 
   return (
